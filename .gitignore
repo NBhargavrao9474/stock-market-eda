@@ -1,0 +1,22 @@
+# Python environments and generated files
+**/venv/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local SQLite database
+backend/stock_market.db*
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Local configuration and editor files
+.env
+**/.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
